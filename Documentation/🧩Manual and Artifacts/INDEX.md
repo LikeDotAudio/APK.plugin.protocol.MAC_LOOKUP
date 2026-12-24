@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — LIB.MAC_LOOKUP |
+| [INTERFACES.md](INTERFACES.md) | APK.plugin.protocol.MAC_LOOKUP — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — LIB.MAC_LOOKUP |
 <!-- /wiki:index -->
