@@ -41,7 +41,7 @@ If you do not set it, the file is `~/.cache/apkaudio/mac_vendors.tsv`, or the sa
 
 ## Built-in data
 
-The library has no screen. This picture shows the vendor list that is compiled into each binary.
+The library has no screen. This picture shows the vendor list that the compiler puts into each binary.
 
 ![The compiled vendor seed: seven OUI blocks and their vendors](../%F0%9F%93%B8Shots/baked-seed.png)
 
